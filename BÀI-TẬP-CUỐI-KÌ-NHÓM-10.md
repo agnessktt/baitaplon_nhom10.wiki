@@ -1,14 +1,14 @@
 BÀI TẬP CUỐI KÌ NHÓM 10
 # Thành viên
-- LÊ THỊ KIỀU TRANG
+1. LÊ THỊ KIỀU TRANG
 + ID: agnessktt
 + MSV: 23010502
 + Chữ kí: 
-- ĐINH THỊ DIỆU LINH
+2. ĐINH THỊ DIỆU LINH
 + ID: diulh
 + MSV:23010471
 + Chữ kí: 
-- NGUYỄN MINH SANG
+3. NGUYỄN MINH SANG
 + ID: minhsangcoder
 + MSV: 23010888
 + Chữ kí:
