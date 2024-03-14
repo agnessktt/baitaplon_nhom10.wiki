@@ -14,7 +14,7 @@ BÀI TẬP CUỐI KÌ NHÓM 10
 + Chữ kí:
 .....
 
-# Bài tập lớn: Bài 06: Xây dựng ứng dụng quản lý bán hàng.
+# Bài tập lớn: Bài 06: Xây dựng ứng dụng quản lý bán hàng
 
 Yêu cầu:
 - Giao diện cửa sổ JavaFX.
