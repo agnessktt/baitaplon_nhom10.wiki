@@ -1,0 +1,33 @@
+BÀI TẬP CUỐI KÌ NHÓM 10
+# Thành viên
+- LÊ THỊ KIỀU TRANG
++ ID: agnessktt
++ MSV: 23010502
++ Chữ kí: 
+- ĐINH THỊ DIỆU LINH
++ ID: diulh
++ MSV:23010471
++ Chữ kí: 
+- NGUYỄN MINH SANG
++ ID: minhsangcoder
++ MSV: 23010888
++ Chữ kí:
+.....
+
+# Bài tập lớn: Bài 06: Xây dựng ứng dụng quản lý bán hàng.
+
+Yêu cầu:
+- Giao diện cửa sổ JavaFX.
+- Có chức năng quản lý sản phẩm (mã, tên, giá, ...).
++ Thêm, sửa, xóa sản phẩm. - Có chức năng quản lý đơn hàng.
++ Thêm, sửa, xóa đơn hàng.
++ Mỗi đơn hàng có thể chứa nhiều sản phẩm - Có liệt kê các đơn hàng trong hệ thống, ...
+- Dữ liệu được lưu trữ xuống file nhị phân
++ Cần tạo các lớp liên quan đến “sản phẩm”, “đơn hàng” để đọc, ghi xuống 1 hay nhiều file.
+- Khi làm việc với dữ liệu trong bộ nhớ, dữ liệu cần được lưu trữ dưới dạng các Collection tùy chọn như ArrayList, LinkedList, Map, ....
+- Sinh viên có thể thêm các chức năng vào chương trình để ứng dụng phong phú hơn bằng cách thêm các nghiệp vụ cho bài toán (tùy chọn).
+........
+
+#1. Sơ đồ khối yêu cầu
+## 1.1 UML Component Diagram
+## 1.2 UML Sequence Diagram
