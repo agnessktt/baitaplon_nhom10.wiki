@@ -1,4 +1,4 @@
-BÀI TẬP CUỐI KÌ NHÓM 10
+
 # Thành viên
 1. LÊ THỊ KIỀU TRANG
 + ID: agnessktt
