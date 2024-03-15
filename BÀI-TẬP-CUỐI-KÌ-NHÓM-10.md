@@ -3,7 +3,7 @@
 1. LÊ THỊ KIỀU TRANG
 + ID: agnessktt
 + MSV: 23010502
-+ Chữ kí:Trang 
++ Chữ kí: Trang 
 2. ĐINH THỊ DIỆU LINH
 + ID: diulh
 + MSV:23010471
