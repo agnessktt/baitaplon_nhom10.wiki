@@ -3,15 +3,15 @@
 1. LÊ THỊ KIỀU TRANG
 + ID: agnessktt
 + MSV: 23010502
-+ Chữ kí: 
++ Chữ kí:Trang 
 2. ĐINH THỊ DIỆU LINH
 + ID: diulh
 + MSV:23010471
-+ Chữ kí: 
++ Chữ kí: Linh
 3. NGUYỄN MINH SANG
 + ID: minhsangcoder
 + MSV: 23010888
-+ Chữ kí:
++ Chữ kí: Sang
 .....
 
 # Bài tập lớn: Bài 06: Xây dựng ứng dụng quản lý bán hàng
