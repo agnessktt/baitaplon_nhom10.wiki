@@ -12,7 +12,6 @@
 + ID: minhsangcoder
 + MSV: 23010888
 + Chữ kí: Sang
-.....
 
 # Bài tập lớn: Bài 06: Xây dựng ứng dụng quản lý bán hàng
 
