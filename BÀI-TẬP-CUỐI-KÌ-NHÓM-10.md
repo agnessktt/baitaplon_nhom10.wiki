@@ -34,3 +34,5 @@ Yêu cầu:
 ![sơ đồ 1 drawio](https://github.com/agnessktt/baitaplon_nhom10/assets/160980419/d4ad739e-a721-48fa-856a-d59f536584c0)
 
 ## 1.2 UML Sequence Diagram
+
+![sơ đồ2 drawio](https://github.com/agnessktt/baitaplon_nhom10/assets/160980419/4cd9c483-96da-4966-a76f-9b963f7ad56e)
